@@ -1,0 +1,34 @@
+{
+  "English Comprehension": {
+    "Grammar": ["Active and Passive Voice", "Direct and Indirect Speech", "Error Spotting", "Sentence Improvement", "Parts of Speech and Usage"],
+    "Vocabulary": ["Synonyms", "Antonyms", "One Word Substitution", "Idioms and Phrases", "Spelling", "Fill in the Blanks", "Homonyms and Homophones"],
+    "Comprehension": ["Cloze Test", "Reading Comprehension", "Sentence Arrangement"]
+  },
+  "General Awareness": {
+    "History": ["Ancient India", "Medieval India", "Modern India"],
+    "Geography": ["Physical Geography", "Population", "Agriculture", "Environment", "Transport and Industry"],
+    "Polity": ["Constitution", "Union Government", "State Government", "Laws and Justice"],
+    "Economics": ["Banking and Finance", "Indian Economy"],
+    "General Science": ["Physics", "Chemistry", "Biology", "Space and Technology"],
+    "Art and Culture": ["Festivals", "Dance", "Music", "Literature", "Art and Heritage"],
+    "Static GK": ["Awards and Honours", "Books and Authors", "Sports", "Organisations", "Important Days", "National Symbols", "Countries and Languages"],
+    "Current Affairs": ["Appointments", "Awards and Rankings", "Government Schemes", "National and International Events"]
+  },
+  "General Intelligence and Reasoning": {
+    "Analogy": ["Number Analogy", "Letter Analogy", "Word Analogy"],
+    "Classification": ["Number Classification", "Word Classification", "Letter Classification"],
+    "Series": ["Number Series", "Letter Series", "Alphanumeric Series", "Missing Letters"],
+    "Verbal Reasoning": ["Alphabet Test", "Coding and Decoding", "Blood Relations", "Direction Sense", "Syllogism", "Ranking", "Seating Arrangement", "Statements and Assumptions", "Information Matching"],
+    "Non-Verbal Reasoning": ["Dice", "Mirror Images", "Figure Series", "Counting Figures", "Paper Folding", "Embedded Figures", "Venn Diagrams", "Cubes", "Figure Completion", "Figure Rotation"],
+    "Mathematical Reasoning": ["Mathematical Operations", "Number Sets", "Missing Numbers", "Calendars", "Arithmetic Reasoning"]
+  },
+  "Quantitative Aptitude": {
+    "Arithmetic": ["Percentage", "Profit and Loss", "Discount", "Ratio and Proportion", "Average", "Time and Work", "Pipes and Cisterns", "Time Speed and Distance", "Simple Interest", "Compound Interest", "Mixtures", "Partnership"],
+    "Number System": ["Divisibility", "HCF and LCM", "Simplification"],
+    "Algebra": ["Algebraic Identities", "Equations"],
+    "Geometry": ["Circles", "Triangles", "Polygons", "Coordinate Geometry", "Lines and Angles"],
+    "Mensuration": ["Plane Figures", "Solids"],
+    "Trigonometry": ["Trigonometric Identities", "Heights and Distances"],
+    "Data Interpretation": ["Tables", "Bar Charts", "Pie Charts", "Line Graphs", "Statistics"]
+  }
+}
